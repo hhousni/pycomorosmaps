@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "pycomorosmaps"
+version = "0.1.0"
+description = "Comoros administrative boundary maps for Python (GeoDataFrame)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [{ name = "hhousni" }]
+keywords = ["comoros", "maps", "geopandas", "shapefiles", "africa"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+dependencies = ["geopandas>=0.12"]
+
+[project.urls]
+Homepage = "https://github.com/hhousni/pycomorosmaps"
+Repository = "https://github.com/hhousni/pycomorosmaps"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pycomorosmaps*"]
+
+[tool.setuptools.package-data]
+pycomorosmaps = ["data/*.gpkg"]
